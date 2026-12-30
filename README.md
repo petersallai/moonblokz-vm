@@ -1,3 +1,5 @@
+> **This repository has moved.** MoonBlokz is developed in one repository now: [moonblokz/moonblokz](https://github.com/moonblokz/moonblokz). The content of this one is in [`crates/moonblokz-vm`](https://github.com/moonblokz/moonblokz/tree/main/crates/moonblokz-vm), with its history. This copy is archived and no longer changes.
+
 # moonblokz-vm
 
 Bytecode execution engine for MoonBlokz chain-configuration parameters — a `no_std`, no-alloc stack machine over `u64` with fuel accounting and a single host seam (FR56).
